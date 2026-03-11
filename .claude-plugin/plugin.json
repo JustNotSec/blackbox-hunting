@@ -1,0 +1,23 @@
+{
+  "name": "blackbox-recon",
+  "version": "1.0.0",
+  "description": "Black-box reconnaissance and security testing plugin for Claude Code CLI. Provides automated recon, enumeration, web application testing, vulnerability scanning, and exploitation guidance for real-world targets.",
+  "author": {
+    "name": "justn"
+  },
+  "license": "MIT",
+  "keywords": [
+    "security",
+    "penetration-testing",
+    "black-box",
+    "reconnaissance",
+    "enumeration",
+    "web-security",
+    "vulnerability-scanning",
+    "OWASP",
+    "nmap",
+    "bug-bounty",
+    "claude-code",
+    "claude-code-plugin"
+  ]
+}

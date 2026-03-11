@@ -1,0 +1,21 @@
+# Output directories (generated at runtime)
+recon/
+enum/
+web/
+vulnscan/
+exploit/
+report/
+
+# Session state
+.claude/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+venv/
